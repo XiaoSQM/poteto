@@ -1,0 +1,7 @@
+interface:
+  display_name: "Poteto 需求与提示词顾问"
+  short_description: "帮你想清目标和范围，查证关键要求，写出能直接使用和验收的提示词"
+  default_prompt: "请用 $poteto 帮我理清下面的想法。范围有分歧时先给建议、讲清差别并问一次，明确后直接给我可复制的提示词。"
+
+policy:
+  allow_implicit_invocation: false
