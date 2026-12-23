@@ -18,6 +18,16 @@ If you already know the scope, say so. Poteto goes straight to the draft.
 
 **Explicit invocation only.** The skill defaults to Simplified Chinese. You can request another language. By default it drafts the prompt and stops. Ask separately or explicitly in the same request if you also want the task performed.
 
+## Working with Plan
+
+If you have Plan installed, invoke both skills for a single conversation.
+
+> $plan:plan $poteto Help me write a prompt for an AI to analyze two creators’ early videos. I’m still figuring out what I want to make. Reply in English.
+
+Plan manages the questions and records your decisions. Poteto helps you compare options from the first turn. For instance, the same screen recording could teach a technique or tell the story of a mistake. Each goal changes which moments the analysis should focus on. You can leave the format open.
+
+When the brief is ready, ask for the prompt. You get one copyable prompt in chat. Approving it does not run the task inside it.
+
 ## Install for Codex
 
 Clone into your personal skills directory. If you already have a folder named `poteto`, check its contents before choosing a location.
@@ -71,6 +81,16 @@ Poteto 会先帮你判断检查到哪一步值得。
 > $poteto 只从界面测试预约和取消，不查代码，不碰线上数据。报告要有步骤、预期和实际结果。只给我提示词。
 
 仅在点名时调用。默认用简体中文，交付提示词后停止。需要继续执行原任务时，请明确说明。
+
+### 与 Plan 搭配使用
+
+如果已安装 Plan，可以同时点名两个技能。
+
+> $plan:plan $poteto 帮我完善一段提示词，让 AI 分析两位创作者的早期视频。我还没想好自己适合做什么。
+
+Plan 负责提问和记录决定。Poteto 从第一轮就帮你比较不同做法。比如同一段录屏，教人操作要看步骤是否清楚，讲一次失败的经历则要看转折发生在哪里。你可以先想清楚想讲什么，稍后再决定怎么拍。
+
+确认简报后，告诉它“按简报写提示词”，就能在聊天里拿到一份可复制的完整提示词。确认定稿不会启动提示词里的任务。
 
 ### 查证与隐私
 
