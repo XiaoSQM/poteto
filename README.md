@@ -16,7 +16,7 @@ Invoke `$poteto` once. Poteto works through three instructions from Lauren Tan�
 2. [Sharpen](references/sharpen.md) identifies source material, methods, tools, and evidence of success within the agreed scope. It leaves experiments to the executor and personal choices to you. **Confirm the approach and acceptance criteria** to move on.
 3. [In your own words](references/in-your-own-words.md) restates your goal and the problem, separating assumptions from decisions. **Confirm this interpretation** to receive one complete prompt.
 
-Poteto uses your language and asks for confirmation in the Codex question interface. You can revise the current step as often as needed. If a correction changes an earlier decision, Poteto resumes at the first affected step. Confirming the final interpretation authorizes drafting the prompt only. No Plan mode or separate pstack installation is required.
+Read the full draft and its supporting examples in the main reply, then confirm or request changes in the Codex question interface. Each revision includes the complete updated version so you can review it with progress messages collapsed. If a correction changes an earlier decision, Poteto resumes at the first affected step. Confirming the final interpretation authorizes drafting the prompt only. Poteto uses your language. No Plan mode or separate pstack installation is required.
 
 ## Install for Codex
 
@@ -44,7 +44,7 @@ Source verification needs web access. The question interface requires a Codex en
 2. [明确怎么做，怎样算做对](references/sharpen.md)。在已确认的范围内，列出原始材料、方法、工具和判断依据。能靠实验决定的交给执行者验证，个人取舍留给你。你确认**做法与验收标准**，再进入第 3 步。
 3. [复述目标，让你看出偏差](references/in-your-own-words.md)。用自己的话复述你的目标和要解决的问题，标出推测。你确认**理解准确**，才会收到一份完整提示词。
 
-**每一步都在 Codex 原生提问界面等你确认。** 你可以直接补充或纠正，不用重新输入 `$poteto`。调整后会停在当前步等你再次确认。如果修改影响了前面的决定，就回到最早受影响的步骤。确认仅用于推进提示词编写。
+**每一步都在正式回复里展示完整成果。** 需求描述、对照表、示例和判断依据可以直接阅读，不用展开“用时”。你在 Codex 原生提问界面确认或提出修改，无需重新输入 `$poteto`。修订后会展示完整新版本，再等你确认。如果修改影响了前面的决定，就回到最早受影响的步骤。确认仅用于推进提示词编写。
 
 Poteto 用你的语言回答。核实来源需要联网，交互提问需要当前环境提供 `functions.request_user_input_async`。
 
