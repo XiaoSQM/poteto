@@ -1,6 +1,6 @@
 interface:
   display_name: "Poteto"
-  short_description: "用专业词汇说清想法，深化需求并核对目标，写成一份提示词"
+  short_description: "分三步确认需求、做法与验收标准、目标理解，再生成最终提示词"
   default_prompt: "$poteto"
 
 policy:

@@ -10,13 +10,13 @@ Turn a rough idea, a reference, or an existing draft into one prompt you can giv
 
 ## How it works
 
-A single invocation combines three instructions from Lauren Tan’s pstack.
+Invoke `$poteto` once. Poteto works through three instructions from Lauren Tan’s pstack, one at a time. **It pauses after every step, even when the request is clear.**
 
-1. [Reframe](references/reframe.md) identifies possible meanings of your request, teaches useful terms through examples with checked sources, and draws on related fields.
-2. [Sharpen](references/sharpen.md) adds the original material, methods, tools, and evidence a professional would use, while keeping the scope intact. The prompt asks the executor to try out choices an experiment can settle.
-3. [In your own words](references/in-your-own-words.md) restates the goal and the problem so you can correct any assumptions.
+1. [Reframe](references/reframe.md) explains possible interpretations, useful terms, verified examples, and ideas from related fields. **Confirm the rewritten request** to move on.
+2. [Sharpen](references/sharpen.md) identifies source material, methods, tools, and evidence of success within the agreed scope. It leaves experiments to the executor and personal choices to you. **Confirm the approach and acceptance criteria** to move on.
+3. [In your own words](references/in-your-own-words.md) restates your goal and the problem, separating assumptions from decisions. **Confirm this interpretation** to receive one complete prompt.
 
-The skill uses your language. When a choice depends on you, it asks through the Codex question interface and waits for your answer. By default, it delivers the prompt and stops. Plan and a separate pstack installation are unnecessary.
+Poteto uses your language and asks for confirmation in the Codex question interface. You can revise the current step as often as needed. If a correction changes an earlier decision, Poteto resumes at the first affected step. Confirming the final interpretation authorizes drafting the prompt only. No Plan mode or separate pstack installation is required.
 
 ## Install for Codex
 
@@ -38,13 +38,15 @@ Source verification needs web access. The question interface requires a Codex en
 
 “起号”可能指选题、表达形式，也可能指吸引第一批观众。早期视频能让你看到博主怎样开场、怎样演示工具。要解释粉丝为什么增长，还需要当时的数据。分清这几种目标，才能决定提示词里该要求 AI 查什么。
 
-### 一次调用，三个步骤
+### 一次调用，分三步确认
 
-1. [Reframe](references/reframe.md) 从你的原话和材料里辨别可能的需求，结合可核实的实例讲解专业词汇，并介绍相邻领域的做法。
-2. [Sharpen](references/sharpen.md) 保持任务范围，补充专业人士会用的原始材料、方法、工具和判断依据。能靠实验决定的事，写进提示词交给执行者验证。
-3. [In your own words](references/in-your-own-words.md) 用自己的话复述你的目标和要解决的问题，方便你发现并纠正误解。
+1. [辨别需求，补充专业知识](references/reframe.md)。从你的原话和材料找出可能的含义，结合核实过的实例讲解术语，借鉴相关领域的做法。你确认**改写后的需求**，再进入第 2 步。
+2. [明确怎么做，怎样算做对](references/sharpen.md)。在已确认的范围内，列出原始材料、方法、工具和判断依据。能靠实验决定的交给执行者验证，个人取舍留给你。你确认**做法与验收标准**，再进入第 3 步。
+3. [复述目标，让你看出偏差](references/in-your-own-words.md)。用自己的话复述你的目标和要解决的问题，标出推测。你确认**理解准确**，才会收到一份完整提示词。
 
-Poteto 用你的语言回答。遇到需要你决定的取舍，会通过 Codex 提问界面等你回答，再把更正合并到最终提示词中。核实来源需要联网，交互提问需要当前环境提供 `functions.request_user_input_async`。
+**每一步都在 Codex 原生提问界面等你确认。** 你可以直接补充或纠正，不用重新输入 `$poteto`。调整后会停在当前步等你再次确认。如果修改影响了前面的决定，就回到最早受影响的步骤。确认仅用于推进提示词编写。
+
+Poteto 用你的语言回答。核实来源需要联网，交互提问需要当前环境提供 `functions.request_user_input_async`。
 
 ### 安装与更新
 
